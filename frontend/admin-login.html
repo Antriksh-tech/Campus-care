@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Login — CampusCare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="animated-bg">
+    <div class="bubbles" aria-hidden="true">
+      <span class="bubble b1"></span>
+      <span class="bubble b2"></span>
+      <span class="bubble b3"></span>
+      <span class="bubble b4"></span>
+      <span class="bubble b5"></span>
+    </div>
+  </div>
+
+  <header class="topbar"><div class="brand">CampusCare</div></header>
+
+  <main class="center-card">
+    <div class="card form-card">
+      <h2>Admin Login</h2>
+
+      <form id="adminLoginForm" class="form" autocomplete="off" novalidate>
+        <label>Email or Username
+          <input id="adminLoginIdentifier" type="text" required placeholder="admin01 or admin@example.com" />
+        </label>
+
+        <label>Password
+          <input id="adminLoginPassword" type="password" required placeholder="Your password" />
+        </label>
+
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Login</button>
+          <a class="btn ghost" href="admin-register.html">Register</a>
+        </div>
+      </form>
+
+      <a class="back-link" href="portal.html">← Back to portal</a>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

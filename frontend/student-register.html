@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Register — CampusCare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="animated-bg"><div class="bubbles" aria-hidden="true">
+    <span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span>
+    <span class="bubble b4"></span><span class="bubble b5"></span></div></div>
+
+  <header class="topbar"><div class="brand">CampusCare</div></header>
+
+  <main class="center-card">
+    <div class="card form-card">
+      <h2>Student Registration</h2>
+
+      <form id="studentRegisterForm" class="form" autocomplete="off" novalidate>
+        <label>Full name
+          <input id="studentName" type="text" required placeholder="Antriksh Gupta" />
+        </label>
+
+        <label>Email
+          <input id="studentEmail" type="email" required placeholder="you@college.edu" />
+        </label>
+
+        <label>Username
+          <input id="studentUsername" type="text" required placeholder="student123" />
+        </label>
+
+        <label>Password
+          <input id="studentPassword" type="password" required placeholder="Choose a password" />
+        </label>
+
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Register</button>
+          <a class="btn ghost" href="student-login.html">Already have an account?</a>
+        </div>
+      </form>
+
+      <a class="back-link" href="portal.html">← Back to portal</a>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
